@@ -3,4 +3,4 @@ Este site é uma atividade para a Universidade Cruzeiro do Sul Virtual
 
 ---
 
-Estará disponivél o código utlizado no site.
+O código utilizado está disponível nos arquivos enviados.
